@@ -1,0 +1,22 @@
+a,b=map(int,input("Enter two numbers:").split(","))
+count=0
+for i in range(a,b+1):
+    if i%5==0:
+        count=count+1
+    else:
+        count=count    
+print("Count",count)        
+
+
+
+
+a,b=map(int,input("Enter two numbers:").split(","))
+count=0
+i=a
+while i<=b:
+    if i%5==0:
+        count=count+1
+    else:
+        count=count   
+    i=i+1     
+print("Count",count)    
